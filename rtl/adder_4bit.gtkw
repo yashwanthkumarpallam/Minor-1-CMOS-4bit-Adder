@@ -1,0 +1,26 @@
+[*]
+[*] GTKWave Analyzer v4.0.0-prealpha (e40ba79) (w)1999-2022 BSI
+[*] Mon Dec 21 14:10:27 2026
+[*]
+[dumpfile] "C:\Users\yashw\OneDrive\Desktop\submission_4bit\submission_4bit\rtl\adder_4bit.vcd"
+[dumpfile_mtime] "Mon Dec 21 14:00:23 2026"
+[dumpfile_size] 37219
+[savefile] "C:\Users\yashw\OneDrive\Desktop\submission_4bit\submission_4bit\rtl\adder_4bit.gtkw"
+[timestart] 0
+[size] 1920 983
+[pos] -219 -216
+*-16.371237 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[sst_width] 280
+[signals_width] 110
+[sst_expanded] 1
+[sst_vpaned_height] 281
+@22
+adder_4bit_tb.A[3:0]
+adder_4bit_tb.B[3:0]
+@28
+adder_4bit_tb.Cin
+adder_4bit_tb.Cout
+@22
+adder_4bit_tb.Sum[3:0]
+[pattern_trace] 1
+[pattern_trace] 0
